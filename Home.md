@@ -1,4 +1,4 @@
-# TIL
-- [6/2](https://github.com/soheekimdev/react-task-tracker/wiki/0602)
-- [6/3](https://github.com/soheekimdev/react-task-tracker/wiki/0603)
-- [6/4](https://github.com/soheekimdev/react-task-tracker/wiki/0604)
+## TIL
+- 배운 것: 커밋 링크 첨부
+- 참고: 따로 검색을 통해 알아본 것
+- 느낀점: 감정, 떠오른 생각, 다짐, 계획 등
