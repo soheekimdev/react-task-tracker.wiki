@@ -1,4 +1,6 @@
 ## 같은 프로그램을 React Native로 만들어보자
+[ReactNativeTaskTracker](https://github.com/soheekimdev/ReactNativeTaskTracker)
+
 1. UI 까지만
 2. 만들면서 모르겠는 거 찾아서 리액트 기본 개념 익히기
 3. 기본적인 RN 컴포넌트 사용해보기
